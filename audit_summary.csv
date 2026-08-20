@@ -1,0 +1,5 @@
+Feature,Current Data Type,Recommended Data Type,Missing Count,Missing Percentage,Duplicate/Quality Issue,Recommended Action
+Unnamed: 0,int64,drop / record_id,0,0.0,Redundant index column,Drop or rename to 'record_id'
+title,object,string,558,0.774,9786 duplicate values; 701 very short titles,Review missing/short titles in cleaning task; no imputation now
+text,object,string,39,0.054,9415 duplicate values; 1847 very short articles,Review missing/empty/duplicate text in cleaning task; no imputation now
+label,int64,category,0,0.0,None — clean binary target,No action needed
